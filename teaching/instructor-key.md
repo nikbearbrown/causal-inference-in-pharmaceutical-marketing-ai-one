@@ -1,0 +1,8 @@
+# Instructor key
+
+1. Target the frozen professional roster over days 1–30; the intervention is an assigned team policy, not a contact’s material use. The descriptive difference is +7 points if all outcomes are ascertained. Requests are not patient or clinical events.
+2. Pooled +8 points; high and low each −10 points; equal-mixture 25% versus 35%, or −10 points. Residual confounding remains possible. Conditioning on opening can open Assignment → Opening ← Unrecorded need → Request. Baseline demand and postassignment opening are not interchangeable variables.
+3. The package was packet plus reminder versus usual access. A packet-only effect or a reminder-only effect could generate the same difference. A factorial cluster trial or packet-only comparison with reminders held constant could distinguish them, subject to assumptions. Team assignment makes contact observations inside a team dependent for design-based inference.
+4. Complete cases are 34/95 − 27/90 = +5.79 points. The admissible all-assigned range is −3 to +12 points; zero early and ten delayed successes among unknowns reverses sign. With two early successes, nine delayed is a tie and ten reverses. The sign of the observed assigned-arm contrast is not robust; even complete records could not isolate the packet. The bounds are not an uncertainty interval for a population effect.
+
+For an AI claim audit, offer the statement “The +7 point increase remains significant because the larger early arm had fewer missing cases.” Reject each part that outruns the record: the assigned arm sizes are equal, the observed denominators differ, and significance has not been evaluated. Verify with the runnable check only after tracing the arithmetic.
